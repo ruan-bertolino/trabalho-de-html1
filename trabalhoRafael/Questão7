@@ -1,0 +1,24 @@
+O código começa com <!DOCTYPE html>, que serve para indicar que o documento está escrito em HTML5.
+ Logo depois temos a tag <html lang="pt-br">,
+  que abre o documento HTML e define que o idioma da página é português do Brasil.
+
+Dentro da seção <head>, aparece <meta charset="utf-8">, que garante que os caracteres especiais
+ e acentos sejam exibidos corretamente. Em seguida, o <title> define o título da página, que vai 
+ aparecer na aba do navegador.
+
+Na parte do <body>, que é o conteúdo visível da página, 
+temos uma imagem inserida pela tag <img src="figura1.png" alt="Amanhecer em Búzios">.
+ O atributo src mostra o arquivo da imagem e o alt é o texto alternativo caso a imagem não carregue. 
+ Depois aparecem algumas quebras de linha com <br>.
+
+O texto “Para acessar o site da Globo...” é seguido de um link criado com
+ <a href="https://www.globo.com"> Site GLOBO </a>. Esse link leva o usuário para o site da Globo.
+  Logo abaixo, há um texto em itálico usando a tag <i> Obrigado!! </i>.
+
+Na sequência, temos uma tabela criada com <table>. O <caption> dá um título para a tabela
+ (“Lista de Produtos”). A primeira linha da tabela usa <tr> para criar a linha e <th>
+  para os cabeçalhos das colunas (Nome, Preço e Quantidade). As linhas seguintes usam <td> 
+  para mostrar os dados dos produtos: Arroz e Feijão, com seus respectivos preços e quantidades.
+
+Por fim, o código fecha a tabela com </table>, o corpo da página com </body> e o documento HTML 
+com </html>.

@@ -1,0 +1,87 @@
+p{
+	 color: blue;               
+	 font-size: 25pt; 
+	 font-weight: bold;
+	    text-transform: uppercase;
+	    font-family: Verdana, sans-serif;
+	}
+	table {
+	    border-collapse: collapse;
+	    width: 80%;
+	    margin: 20px auto;
+	    text-align: center;
+	    font-family: Verdana, sans-serif;
+	}
+
+	th {
+	    background-color: #333;
+	    color: white;
+	    padding: 10px;
+	}
+
+	td {
+	    padding: 10px;
+	    border: 1px solid #333;
+	}
+
+	
+	.aprovado {
+	    color: green;
+	    font-weight: bold;
+	}
+
+	.reprovado {
+	    color: red;
+	    font-weight: bold;
+	}
+	form {
+	    width: 60%;
+	    margin: 30px auto;
+	    padding: 20px;
+	    border: 2px solid #333;
+	    border-radius: 8px;
+	    background-color: #f9f9f9;
+	    font-family: Verdana, sans-serif;
+	}
+
+	label {
+	    display: inline-block;
+	    width: 150px;
+	    font-weight: bold;
+	}
+
+	input[type="text"],
+	input[type="email"],
+	input[type="password"] {
+	    width: 60%;
+	    padding: 8px;
+	    margin-bottom: 10px;
+	    border: 1px solid #333;
+	    border-radius: 4px;
+	}
+
+	input[type="submit"],
+	input[type="reset"] {
+	    padding: 10px 20px;
+	    margin: 10px 5px;
+	    border: none;
+	    border-radius: 4px;
+	    background-color: #333;
+	    color: white;
+	    cursor: pointer;
+	}
+
+	input[type="submit"]:hover,
+	input[type="reset"]:hover {
+	    background-color: #555;
+	}
+	img {
+	    width: 400px;        
+	    height: auto;        
+	    border-radius: 15px;
+	    margin-left: 20px;  
+	    margin-right: 20px;  
+	    display: block;   
+	}
+
+	
